@@ -1,13 +1,21 @@
-<p align="center"><img src="https://avatars.githubusercontent.com/u/372013153?v=4" width="100" alt="SonekaCraft logo" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CubloomMods/.github/main/profile/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CubloomMods/.github/main/profile/assets/banner-light.svg">
+  <img alt="Cubloom — Build. Explore. Create." src="https://raw.githubusercontent.com/CubloomMods/.github/main/profile/assets/banner-dark.svg">
+</picture>
 
-![SonekaCraft](assets/banner.svg)
+Creating thoughtful Minecraft experiences through mods, modpacks and development tools.
 
-Minecraft mods, modpacks and development tools.
+## What we build
 
-## Focus
-
-Curated Minecraft experiences built around meaningful progression, automation, creativity and quality-of-life improvements.
+- Modpacks with meaningful progression.
+- Mods that expand gameplay and creativity.
+- Tools that simplify modding and development.
 
 ## Projects
 
-**Mineshoku: Equivalent Reincarnation** — a planned fantasy modpack combining magic, exploration and EMC-driven progression. Release and compatibility information will be published once validated.
+**Mineshoku: Equivalent Reincarnation**
+
+A planned fantasy modpack combining magic, exploration, automation and equivalent-exchange progression.
+
+*Status: Planned.*
