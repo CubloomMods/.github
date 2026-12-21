@@ -1,8 +1,10 @@
+<p align="center"><img src="https://avatars.githubusercontent.com/u/372013153?v=4" width="100" alt="SonekaCraft logo" /></p>
+
 ![SonekaCraft](assets/banner.svg)
 
 Minecraft mods, modpacks and development tools.
 
-## Our focus
+## Focus
 
 Curated Minecraft experiences built around meaningful progression, automation, creativity and quality-of-life improvements.
 
